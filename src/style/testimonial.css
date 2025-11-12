@@ -1,0 +1,119 @@
+/* 🔹 Global styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f7fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 🔹 Main container */
+.main-div {
+  text-align: center;
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.main-div h1 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* 🔹 Card container */
+.main-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-cards img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #007bff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔹 Name, Job & Text */
+.main-cards div {
+  margin: 5px 0;
+}
+
+.main-cards h2,
+.main-cards p {
+  margin: 0;
+  padding: 0;
+}
+
+.main-cards div:nth-child(2) {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.main-cards div:nth-child(4) {
+  color: #007bff;
+  font-weight: 500;
+}
+
+.main-cards div:nth-child(5) {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 5px;
+  text-align: center;
+  max-width: 300px;
+}
+
+/* 🔹 Buttons for next/previous */
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.btns button {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btns button:hover {
+  background-color: #0056b3;
+  transform: scale(1.1);
+}
+
+/* 🔹 Surprise Me Button */
+.Cards > div:last-child button {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.Cards > div:last-child button:hover {
+  background-color: #e64a19;
+  transform: scale(1.05);
+}
